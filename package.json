@@ -1,0 +1,57 @@
+{
+  "name": "agent-tina-chatbot",
+  "version": "1.0.0",
+  "description": "Human-like conversational chatbot with memory, emotional awareness, and personalization",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "jest --forceExit",
+    "test:memory": "ts-node src/tests/testMemory.ts",
+    "test:tone": "ts-node src/tests/testTone.ts",
+    "test:hallucination": "ts-node src/tests/testHallucination.ts"
+  },
+  "keywords": [
+    "chatbot",
+    "conversational-ai",
+    "gemini",
+    "memory",
+    "emotional-intelligence"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.13.0",
+    "axios": "^1.6.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "pg": "^8.10.0",
+    "redis": "^4.6.7",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.2",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.0"
+  }
+   
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo \"no build needed\""
+  },
+  "dependencies": {
+    "@vercel/node": "^3.0.0",
+    "express": "^4.18.0"
+  }
+}
+
+
